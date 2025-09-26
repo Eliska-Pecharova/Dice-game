@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*ALL PAGE*/
+.allPage {
+  background: linear-gradient(#0000ff, #7fffd4);
+  height: 100vh;
+  position: relative;
+}
+
+/*PLAYGROUND*/
+.playground {
+  width: 80%;
+  height: 80%;
+  background-color: #ffe4c4;
+  position: absolute;
+  top: 10%;
+  left: 10%;
+}
+
+/*Total Score*/
+.totalScore {
+  font-size: 30px;
+  color: #076279;
+  font-weight: bold;
+}
+
+.totalScore p:nth-of-type(2) {
+  font-size: 40px;
+  text-align: center;
+}
+
+.totalScore0 {
+  position: absolute;
+  top: 15%;
+  left: 10%;
+}
+
+.totalScore1 {
+  position: absolute;
+  top: 15%;
+  right: 10%;
+}
+
+/*CURRENT SCORE*/
+.currentScore {
+  width: 150px;
+  height: 150px;
+  background-color: #00ffff;
+}
+
+.currentScore p {
+  font-size: 20px;
+  color: #000;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.currentScore p:nth-child(2) {
+  font-size: 40px;
+}
+
+.currentScore0 {
+  position: absolute;
+  top: 40%;
+  left: 10%;
+}
+
+.currentScore1 {
+  position: absolute;
+  top: 40%;
+  right: 10%;
+}
+
+/*BUTTONS*/
+.middleText {
+  position: absolute;
+  top: 70%;
+  left: 37%;
+  text-align: center;
+  font-size: 25px;
+}
+
+.btn {
+  border: 2px solid #0000ff;
+  padding: 5px 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background-color: rgb(47, 47, 235);
+  color: #fff;
+}
+
+.btn:hover {
+  border: 2px solid #3030fd;
+  background-color: rgb(76, 76, 241);
+}
+
+/*DICE IMAGE*/
+.dice {
+  position: absolute;
+  top: 30%;
+  left: 43%;
+}
+
+.dice img {
+  width: 80px;
+  height: 80px;
+}
+
+/*ACTIVE PLAYER*/
+.active {
+  color: #fff;
+  border: 2px solid #0000ff;
+  background-color: #0000ff;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
